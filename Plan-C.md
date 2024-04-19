@@ -1,0 +1,2 @@
+The Plan C is an item that is used to make poisoned bread. It is crafted by combining\
+a beetroot stew with [poison bioweapon](https://github.com/Cod1ngGamer/Biowarfare/wiki/Poison-bioweapon) in a brewing stand.
